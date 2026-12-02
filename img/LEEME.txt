@@ -1,5 +1,5 @@
-Pon aquí las imágenes con estos nombres exactos (en minúsculas, .jpg):
-
+Las imágenes ya están puestas (fotos gratuitas de Unsplash, ver CREDITOS.txt).
+Si quieres cambiar alguna, sustitúyela manteniendo exactamente el mismo nombre:
   inicio.jpg  -> fondo de la pantalla de inicio (se ve muy oscuro, al 28 %)
   post1.jpg   -> estatua griega
   post2.jpg   -> cueva oscura
