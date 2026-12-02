@@ -1,0 +1,13 @@
+Pon aquí las imágenes con estos nombres exactos (en minúsculas, .jpg):
+
+  inicio.jpg  -> fondo de la pantalla de inicio (se ve muy oscuro, al 28 %)
+  post1.jpg   -> estatua griega
+  post2.jpg   -> cueva oscura
+  post3.jpg   -> sala de cine oscura o pantalla
+  post4.jpg   -> busto de mármol
+  post5.jpg   -> excavación arqueológica
+  post6.jpg   -> columnas griegas al atardecer
+
+Recomendado: verticales (9:16), 1080 px de ancho como máximo
+y menos de 250 KB cada una para que cargue rápido con datos móviles.
+Si falta alguna, la web muestra un degradado oscuro con una cueva.
